@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Contato - Fogo e Brasa</title>
+    <link rel="stylesheet" href="LOCALIZAÇÃOCTT.CSS">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+         <nav>
+    <ul>
+        <li><a href="INDEX.HTML">INÍCIO</a></li> 
+        <li><a href="LOGIN2.HTML">LOGIN</a></li>
+        <li><a href="CADASTRO3.HTML">CADASTRO</a></li>
+        <li><a href="CARDÁPIO4.HTML">CÁRDAPIO</a></li> 
+        <li><a href="PROMOÇÕES5.HTML">PROMOÇÕES</a></li>
+        <li><a href="LOCALIZAÇÃOCTT6.HTML">LOCALIZAÇÃO</a></li>  
+    </ul>
+</nav>
+    </header>
+
+    <main class="container-contato">
+        <h2>Fale Conosco</h2>
+        
+        <div class="contato-grid">
+            <!-- 3.1.2 Apresentar localização física e formas de contato -->
+            <div class="info-contato">
+                <h3>Onde estamos</h3>
+                <p><strong>Endereço:</strong> Av. Bento Gonçalves, 1700 - Centro</p>
+                <p><strong>Cidade:</strong> Pelotas - RS, 96015-000</p>
+                <p><strong>Telefone:</strong> (53) 3232-9868</p>
+                <p><strong>WhatsApp:</strong> (53) 99999-1898</p>
+                <p><strong>Email:</strong> contato@fogoebrasa.com.br</p>
+                <p><strong>Horário:</strong> Terça a Domingo, 10h às 23h</p>
+                
+                <h3>Faça sua reserva</h3>
+                <a href="https://wa.me/5553999999898?text=Olá, gostaria de fazer uma reserva" target="_blank" class="btn">Reservar no WhatsApp</a>
+
+                <h3>Localização</h3>
+                <!-- 3.2.3 Link para YouTube ou Maps em nova janela -->
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3392.123456789!2d-52.342!3d-31.765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDQ1JzU0LjAiUyA1MsKwMjAnMzEuMiJX!5e0!3m2!1spt-BR!2sbr!4v1699999999999!5m2!1spt-BR!2sbr" 
+                    width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+
+            <!-- 3.2.1 Formulário para contato -->
+            <div class="form-contato">
+                <h3>Envie uma mensagem</h3>
+                <?php echo $mensagem_status; ?>
+                <form method="POST" action="contato.php">
+                    <label for="nome">Nome completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="telefone">Telefone/WhatsApp:</label>
+                    <input type="tel" id="telefone" name="telefone" required>
+
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+                    <button type="submit" class="btn">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <p><strong>Endereço:</strong> Av. Bento Gonçalves 1700 - Pelotas/RS</p>
+            <p><strong>Contato:</strong> (53) 3232-9868 | contato@fogoebrasa.com.br</p>
+            <p><strong>Horário:</strong> Ter-Dom, 10h às 23h</p>
+        </div>
+        <p class="copy">© 2026 Fogo e Brasa</p>
+    </footer>
+</body>
+</html>

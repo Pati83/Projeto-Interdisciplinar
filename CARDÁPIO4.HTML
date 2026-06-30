@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fogo e Brasa</title>
+
+<link rel="stylesheet" href="CARDÁPIO.CSS">
+</head>
+
+<body>
+    <nav>
+    <ul>
+        <li><a href="INDEX.HTML">INÍCIO</a></li>
+        <li><a href="LOGIN2.HTML">LOGIN</a></li>
+        <li><a href="CADASTRO3.HTML">CADASTRO</a></li>
+        <li><a href="CARDÁPIO4.HTML">CÁRDAPIO</a></li> 
+        <li><a href="PROMOÇÕES5.HTML">PROMOÇÕES</a></li>
+        <li><a href="LOCALIZAÇÃOCTT6.HTML">LOCALIZAÇÃO</a></li>  
+    </ul>
+</nav>
+
+<div class="container">
+
+    <h1>🔥 FOGO E BRASA</h1>
+
+    <div class="layout">
+
+        <!-- CARDÁPIO -->
+        <div class="cardapio">
+
+            <h2>COMIDAS</h2>
+
+            <div class="produto">
+                <span>🔥 Picanha</span>
+                <span>R$ 89,90</span>
+                <button class="add" data-nome="Picanha" data-preco="89.90">🛒</button>
+            </div>
+
+            <div class="produto">
+                <span>🔥 Alcatra</span>
+                <span>R$ 79,90</span>
+                <button class="add" data-nome="Alcatra" data-preco="79.90">🛒</button>
+            </div>
+
+            <div class="produto">
+                <span>🔥 Costela</span>
+                <span>R$ 74,90</span>
+                <button class="add" data-nome="Costela" data-preco="74.90">🛒</button>
+            </div>
+
+            <h2>BEBIDAS</h2>
+
+            <div class="produto">
+                <span>🥤 Refrigerante</span>
+                <span>R$ 8,90</span>
+                <button class="add" data-nome="Refrigerante" data-preco="8.90">🛒</button>
+            </div>
+
+            <div class="produto">
+                <span>🍺 Chopp</span>
+                <span>R$ 12,90</span>
+                <button class="add" data-nome="Chopp" data-preco="12.90">🛒</button>
+            </div>
+            
+        </div>
+        <!-- CARRINHO -->
+        <div class="carrinho">
+
+            <h2>🛒 CARRINHO</h2>
+
+            <ul id="lista"></ul>
+
+            <h3>Total: R$ <span id="total">0.00</span></h3>
+
+            <button id="limpar">Limpar Carrinho</button>
+
+        </div>
+
+    </div>
+
+</div>
+  
+
+<script src="CARDÁPIO.JS"></script>
+
+</body>
+</html>

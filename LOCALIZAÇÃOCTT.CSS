@@ -1,0 +1,118 @@
+/* Menu */
+nav {
+    background-color: #e37e0bf9;
+    padding: 15px 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #ff9900;
+    border-radius: 5px;
+}
+
+
+
+/* CSS DA PÁGINA DE CONTATO */
+.container-contato {
+    padding: 40px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.container-contato h2 {
+    text-align: center;
+    color: #222120;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+}
+
+.contato-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.info-contato, .form-contato {
+    background: #eeecec;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #444;
+}
+
+.info-contato h3, .form-contato h3 {
+    color: #101010;
+    margin-top: 0;
+    border-bottom: 2px solid #8B0000;
+    padding-bottom: 10px;
+}
+
+.form-contato label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-contato input, .form-contato textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bf6f6f;
+    background: #efe9e9;
+    color: #1c1b1b;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.form-contato button {
+    margin-top: 20px;
+    width: 100%;
+    cursor: pointer;
+    border: none;
+}
+
+.sucesso {
+    background: #2e7d32;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.erro {
+    background: #c62828;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Responsivo pro celular */
+@media (max-width: 768px) {
+    .contato-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Rodapé */
+footer {
+    background-color: #ff9900;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}

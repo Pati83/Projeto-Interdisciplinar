@@ -1,0 +1,102 @@
+/* Menu */
+nav {
+    background-color: #f0820b; /* amarelo */
+    width: 100%;
+    padding: 15px 0;
+    position: fixed; /* fixa no topo */
+    top: 0;
+    left: 0;
+    box-shadow: 0 2px 8px rgba(244, 241, 241, 0.2);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+    padding: 10px 15px;
+}
+
+nav ul li a:hover {
+    background-color: #eee9e9;
+    border-radius: 5px;
+}
+
+body {
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding-top: 80px; /* espaço para o menu */
+}
+
+.container{
+    padding:20px;
+    text-align:center;
+}
+
+.layout{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.cardapio, .carrinho{
+    background:#706e6edf;
+    padding:20px;
+    border-radius:10px;
+    width:300px;
+}
+
+.produto{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#e17808;
+    margin:10px 0;
+    padding:10px;
+    border-radius:8px;
+}
+
+.add{
+    background:#ec0404;
+    border:none;
+    color:#f7f6f3;
+    padding:8px 10px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+.add:hover{
+    background:#d7d1d1;
+}
+
+#lista{
+    list-style:none;
+    padding:0;
+}
+
+#lista li{
+    background:#e90707;
+    margin:5px 0;
+    padding:8px;
+    border-radius:6px;
+}
+
+#limpar{
+    margin-top:10px;
+    padding:10px;
+    width:100%;
+    background:red;
+    border:none;
+    color:#000000;
+    cursor:pointer;
+}
